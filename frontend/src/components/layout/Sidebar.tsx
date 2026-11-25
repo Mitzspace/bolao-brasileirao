@@ -35,10 +35,10 @@ export function Sidebar() {
 
   return (
     <aside className="hidden md:flex flex-col w-64 h-screen bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-r border-gray-100 dark:border-gray-800 shrink-0">
-      <div className="mx-3 mt-4 mb-3 px-3 py-3 flex items-center gap-3 rounded-2xl bg-gradient-to-br from-brand-50 to-gold-50/60 dark:from-brand-900/30 dark:to-gray-900 border border-brand-100/70 dark:border-brand-900/40">
+      <div className="mx-3 mt-4 mb-3 px-3 py-3 flex items-center gap-3 rounded-2xl bg-brand-50 dark:bg-brand-900/30 border border-brand-100/70 dark:border-brand-900/40">
         <LogoApp />
         <div className="min-w-0">
-          <h1 className="font-bold text-gray-900 dark:text-white leading-tight truncate" title={bolao?.nome}>{bolao?.nome ?? 'Gestão de bolões'}</h1>
+          <h1 className="font-display font-semibold text-gray-900 dark:text-white leading-tight truncate" title={bolao?.nome}>{bolao?.nome ?? 'Gestão de bolões'}</h1>
           <p className="text-xs text-gray-500 dark:text-gray-400 truncate">{bolao ? `${bolao.campeonato} ${bolao.ano ?? ''}` : 'Gestão de bolões'}</p>
         </div>
       </div>
@@ -58,7 +58,7 @@ export function Sidebar() {
                     aria-current={active ? 'page' : undefined}
                     className={`group w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all ${
                       active
-                        ? 'bg-gradient-to-br from-brand-600 to-brand-500 text-white shadow-md shadow-brand-600/25'
+                        ? 'bg-brand-600 dark:bg-brand-500 text-white shadow-md shadow-brand-600/25'
                         : 'text-gray-600 dark:text-gray-400 hover:bg-gray-100/80 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-gray-100'
                     }`}
                   >
